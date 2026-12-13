@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Page not found</title>
+<meta name="robots" content="noindex">
+<script>
+var p = location.pathname, m = p.match(/^\/paradots(\/.*)?$/i);
+if (m && !/^\/paradots(\/|$)/.test(p)) { location.replace("/paradots" + (m[1] || "/") + location.search + location.hash); }
+</script>
+</head>
+<body>
+<p>Page not found. The parAdots site is at <a href="https://nhigazi.github.io/paradots/">https://nhigazi.github.io/paradots/</a></p>
+</body>
+</html>
